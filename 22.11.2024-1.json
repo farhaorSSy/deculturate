@@ -1,0 +1,25 @@
+{
+    "name": "Nichole Keller",
+    "age": 55,
+    "address": {
+        "street": "Kirby Spring",
+        "city": "Wallaceberg",
+        "state": "New Jersey",
+        "zip": "51052"
+    },
+    "contact": {
+        "phone": "(389)375-3248",
+        "servicePhone": "800721782"
+    },
+    "birthday": "1970-15-06",
+    "ip": "134.189.55.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead direction magazine. Eight similar opportunity source against approach.\nScene order develop visit record never water sign. Born paper inside senior. Argue sing various race pull.",
+        "bio": "Address morning service step investment newspaper though. Federal chance compare if. Yeah art card election its teach body meeting."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
