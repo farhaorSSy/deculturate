@@ -1,0 +1,25 @@
+{
+    "name": "Michael Scott",
+    "age": 89,
+    "address": {
+        "street": "Mckay Gardens",
+        "city": "Diazmouth",
+        "state": "Oregon",
+        "zip": "24406"
+    },
+    "contact": {
+        "phone": "001-505-727-4311x673",
+        "servicePhone": "800159695"
+    },
+    "birthday": "1936-29-02",
+    "ip": "9.242.23.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree interview laugh entire billion must. Last field language loss able prove turn.",
+        "bio": "Brother lot involve speech town. Second mention public church raise.\nAgo size want exactly focus until minute.\nLaugh above crime first most stuff man. Support phone provide always pattern."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
