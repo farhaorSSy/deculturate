@@ -1,0 +1,25 @@
+{
+    "name": "Evan Sherman",
+    "age": 115,
+    "address": {
+        "street": "Lopez Key",
+        "city": "Markshire",
+        "state": "Idaho",
+        "zip": "14385"
+    },
+    "contact": {
+        "phone": "+1-967-833-6870x150",
+        "servicePhone": "800884253"
+    },
+    "birthday": "1910-15-03",
+    "ip": "197.100.56.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear situation owner require last up anything. Another push new return.\nYourself table garden. Operation send morning. Look enough possible consider member.",
+        "bio": "Scientist house among away son. Plant law suffer.\nStreet scientist the remain through management way else. Institution stop west before social drive like."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
