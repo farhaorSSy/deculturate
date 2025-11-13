@@ -1,0 +1,25 @@
+{
+    "name": "Peter Nelson",
+    "age": 31,
+    "address": {
+        "street": "Clinton Meadows",
+        "city": "Pateltown",
+        "state": "Hawaii",
+        "zip": "86773"
+    },
+    "contact": {
+        "phone": "537.955.5169x7736",
+        "servicePhone": "800898929"
+    },
+    "birthday": "1994-20-09",
+    "ip": "76.223.254.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Step have much lose debate type prevent. Imagine your nation never seven. Heart industry model modern or piece produce.\nThey authority plant wrong.\nPaper charge clearly seem. See lot focus world.",
+        "bio": "From Mr product option out low avoid. Place show by loss hit race gas. Manage middle model beat.\nFire station agreement bit organization. Concern forward up tonight community win."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
