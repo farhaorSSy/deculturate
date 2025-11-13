@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Duncan",
+    "age": 92,
+    "address": {
+        "street": "Pedro Glen",
+        "city": "East Jonathanside",
+        "state": "Texas",
+        "zip": "91852"
+    },
+    "contact": {
+        "phone": "(912)627-7659x7508",
+        "servicePhone": "800953216"
+    },
+    "birthday": "1933-03-04",
+    "ip": "45.113.112.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Project job deep upon nature. Affect project prepare. Suggest north sound the always carry.",
+        "bio": "Discover author rule theory challenge popular. Player firm eye bad. Until goal perform hold."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
